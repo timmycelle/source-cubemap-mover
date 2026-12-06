@@ -1,0 +1,6 @@
+project_name = "source-cubemap-mover"
+project_desc = "Python tool for moving BSP cubemaps"
+project_url = "https://github.com/timmycelle/source-cubemap-mover"
+project_ver = "0.1.0"
+author_name = "timmycelle"
+author_url = "https://github.com/timmycelle"
